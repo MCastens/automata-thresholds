@@ -1,0 +1,1438 @@
+{
+  "summary": {
+    "machines": 46,
+    "roots": 2576,
+    "extremal_analytic": 46,
+    "extremal_candidate": 46,
+    "extremal_single_letter_analytic": 0,
+    "extremal_single_letter_candidate": 0
+  },
+  "rows": [
+    {
+      "n": 11,
+      "mu": 13,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          21,
+          true,
+          "coverage"
+        ],
+        [
+          16,
+          false,
+          "fold"
+        ],
+        [
+          15,
+          false,
+          "fold"
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "mu": 16,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          25,
+          true,
+          "coverage"
+        ],
+        [
+          18,
+          false,
+          "fold"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "mu": 19,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          29,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 17,
+      "mu": 22,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          33,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 19,
+      "mu": 25,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          37,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 21,
+      "mu": 28,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          41,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 23,
+      "mu": 31,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          45,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 25,
+      "mu": 34,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          49,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 27,
+      "mu": 37,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          53,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 29,
+      "mu": 40,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          57,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 31,
+      "mu": 43,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          61,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 33,
+      "mu": 46,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          65,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 35,
+      "mu": 49,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          69,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 37,
+      "mu": 52,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          73,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 39,
+      "mu": 55,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          77,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 41,
+      "mu": 58,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          81,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 43,
+      "mu": 61,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          85,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 45,
+      "mu": 64,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          89,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 47,
+      "mu": 67,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          93,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 49,
+      "mu": 70,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          97,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 51,
+      "mu": 73,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          101,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 53,
+      "mu": 76,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          105,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 55,
+      "mu": 79,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          109,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 57,
+      "mu": 82,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          113,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 59,
+      "mu": 85,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          117,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 61,
+      "mu": 88,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          121,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 63,
+      "mu": 91,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          125,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 65,
+      "mu": 94,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          129,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 67,
+      "mu": 97,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          133,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 69,
+      "mu": 100,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          137,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 71,
+      "mu": 103,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          141,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 73,
+      "mu": 106,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          145,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 75,
+      "mu": 109,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          149,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 77,
+      "mu": 112,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          153,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 79,
+      "mu": 115,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          157,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 81,
+      "mu": 118,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          161,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 83,
+      "mu": 121,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          165,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 85,
+      "mu": 124,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          169,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 87,
+      "mu": 127,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          173,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 89,
+      "mu": 130,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          177,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 91,
+      "mu": 133,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          181,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 93,
+      "mu": 136,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          185,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 95,
+      "mu": 139,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          189,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 97,
+      "mu": 142,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          193,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 99,
+      "mu": 145,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          197,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    },
+    {
+      "n": 101,
+      "mu": 148,
+      "periods": [
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          201,
+          true,
+          "coverage"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ],
+        [
+          1000000000,
+          false,
+          "fail"
+        ]
+      ]
+    }
+  ]
+}

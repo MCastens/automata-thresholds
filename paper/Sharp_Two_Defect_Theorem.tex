@@ -1,0 +1,253 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.08in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,fancyhdr,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp compress-with-another thresholds for binary automata with two local defects},pdfauthor={Michael Castens}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Binary synchronizing automata}\fancyhead[R]{\small Compress-with-another thresholds}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
+\newtheorem{theorem}{Theorem}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\ZZ}{\mathbb Z}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries Sharp compress-with-another thresholds\\[4pt] for binary automata with two local defects\par}
+\medskip
+{\large Michael Castens\par}
+{\small Preprint for specialist review \hfill 15 December 2026}
+\begin{abstract}
+A word compresses a designated state if it maps that state and some other initial state to the same image. We determine the largest minimum word length for strongly connected synchronizing binary automata with exactly two state--letter entries that fail to return after two applications. For every $n\ge10$ the answer is $\fl{3n/2}-3$. Alternating paths yield the upper bound. A potential on pairs proves sharpness for a family at every size. The family gives an unrestricted binary lower bound and rules out a uniform $4n/3+O(1)$ upper bound. The sharp formula and these numerical consequences are formalized in Lean~4.
+\end{abstract}
+{\small\textbf{Keywords.} Synchronization, finite automata, pair compression, extremal word length.}
+\section{Result and scope}
+A transition can erase a distinction between two states. We ask how long a prescribed distinction can survive when the comparison state is freely chosen. For automata close to having two involutive letters, the reversible part of the dynamics gives a path structure that can be used to answer this extremal question.
+
+A complete binary automaton on a finite set $Q$ gives two maps $0,1:Q\to Q$. Write $xw$ for execution of a word from left to right, with $x\epsilon=x$. Strong connectivity means that for any ordered pair $x,y$ some word sends $x$ to $y$. Synchronization means that some word has rank $|Qw|=1$. Define
+\[
+ \mu(q)=\min\{|w|:\text{there exists }x\ne q\text{ with }xw=qw\}.
+\]
+Both trajectories execute the same instructions. The other initial state may be chosen freely. Equivalently the kernel class of $q$ under $w$ must have size at least two.
+
+A \emph{defect} is a state-letter entry $(x,c)$ with $(xc)c\ne x$. Count entries separately, including entries of the same letter. This differs from counting missing images of a map. Let $M_2(n)$ maximize $\mu(q)$ over states of strongly connected synchronizing binary automata on $n$ states with exactly two defects.
+\begin{theorem}
+For every $n\ge 10$,
+\[
+ M_2(n)=\fl{3n/2}-3.
+\]
+A merging word within this bound can be chosen with at most two indices at which consecutive letters agree.
+\end{theorem}
+Szyku{\l}a posed the problem in \cite[Open Problem~4]{early} and conjectured a linear bound in \cite[Conjecture~6]{survey}. Our examples force any leading coefficient to be at least $3/2$. The unrestricted linear upper bound remains open.
+\newpage
+\section{The reversible graph and the single path}
+Draw an undirected edge of colour $c$ for each two-cycle of $c$. Each colour is a matching. A cycle, including a parallel-edge cycle, has no outgoing transition, so strong connectivity would make it the entire machine, contrary to the defects. Thus components are alternating paths, possibly isolated vertices. With several paths each needs an outgoing defect. Hence either there are two paths with one exit each to the other, or one path with both endpoint slots defective.
+
+In the latter case number states $0,\ldots,n-1$. The missing transitions at the left and right ends go to $t>0$ and $v<n-1$ respectively. Classify distinct unordered pairs by their even difference $D_d$ if they have equal parity, and by their odd sum $S_s$ otherwise. Reversible steps preserve these labels, by parallel or opposite motion. All possible steps using an endpoint defect are listed below. Reclassify each output after the step.
+\[
+\begin{array}{lll}
+\text{label}&\text{boundary used}&\text{output}\\ \hline
+D_d&\text{left}&(t,d-1)\\
+D_d&\text{right}&(n-d,v)\\
+S_s,\ s<n-1&\text{left}&(t,s+1)\\
+S_s,\ s>n-1&\text{right}&(s-n,v)\\
+S_{n-1}&\text{both}&(t,v)
+\end{array}
+\]
+Indeed, in the first row the pair is $(0,d)$ and the missing left letter moves $d$ left. The other rows follow by the same endpoint rule. In the last row $n$ is even and both endpoints use the same missing letter.
+
+Call an exit flipping if it changes parity. If both flip, opposite parities never merge. If exactly one flips, orient it on the left. We claim $t=1$. Otherwise $p=t+1\ge4$ is even. Start with $D_d$ for $d\in\{2,p-2\}$. Left exit gives $D_{p-d}$. Right exit gives $S_s$ with $s=v+n-d$. If $s>n-1$ its exit returns $D_d$. If $s<n-1$ its exit gives $S_{s+p}$ with $s+p>n-1$, then $D_{p-d}$. At equality $v=d-1$ gives $D_{p-d}$ directly. This closed collection avoids the diagonal, contradicting synchronization.
+
+For $t=1$ every pair $(i,i+2)$ translates left in $i$ common steps to $(0,2)$ and merges on the next letter. These pairs cover the path and cost at most $n-2$. The translations alternate and so does the final step.
+\newpage
+\section{Remaining single path cases and phase coordinates}
+Suppose neither exit flips. For even $n$, start in $D_2$. Its two exits lead to $S_{t+1}$ and $S_{v+n-2}$ respectively. The first sum is at most $n-1$, the second at least $n-1$. Strict inequalities give returns to $D_2$. Equality requires $t=n-2$ or $v=1$. The simultaneous exit gives $S_{t+v}$, returning to $D_2$ on the appropriate side if only one equality holds, and staying central if both hold. Thus synchronization is impossible.
+
+For odd $n$ both destinations are even. If $t<n-1$ and $v>0$, the same strict inequalities suffice. If $t=n-1$ and $v>0$, take $d\in\{2,v\}$. The two $D_d$ exits give right-side sums $n+d-2$ and $v+n-d$, returning respectively to $D_{v+2-d}$ and $D_d$. Reflection handles the opposite case. The only possibility left is $t=n-1,v=0$. The sums $n-2,n$ cover every state by pairing it with its complement in one of these odd sums. Move outward along the corresponding sum to $(0,n-2)$ or $(1,n-1)$ and then merge by the endpoint letter. These alternating words cost at most $\fl{(n-2)/2}+1\le n-2$.
+
+\subsection*{Two paths}
+Orient each path from its loop end to its exit end. For a singleton the nonexit letter loops. Write $a,b$ for their state counts, $a+b=n$. For either path of size $m$ with exit letter $e$, put $M=2m$. A phase $0\le r<M$ specifies position and next letter
+\[
+ x(r)=\begin{cases}m-1-r&r<m,\\r-m&r\ge m,\end{cases}
+ \qquad c(r)=1+e+r\pmod2 .
+\]
+The two phases at a position have opposite next letters. Let $J$ toggle the letter without moving, and $F$ execute the letter and toggle it. Then
+\[
+ J(r)=M-1-r,\qquad F(r)=r+1\quad(r<M-1).
+\]
+Indeed the first half walks toward position zero, loops once, and the second half walks toward the exit. At $M-1$ the next $F$ takes the exit, entering the other path at its destination with next letter $1-e$. Write $j_A,j_B$ for the incoming phases. Both have parity $e_A+e_B\bmod 2$.
+
+Apply operations simultaneously to equal-next-letter pairs. Reading the executed letters gives one common word costing one per $F$ and zero per $J$. Conversely choose the initial letter freely and insert $J$ between repeated instructions. Equality of original states at any such time means equality of phases.
+\newpage
+\section{Alternation and cycle partners}
+Put $M_A=2a,M_B=2b$, and write
+\[
+ S_i=M_i-j_i,\quad P=S_A+S_B,\quad B_A=0,\quad B_B=S_A.
+\]
+The suffixes $j_i\le r<M_i$ form one $F$-cycle of even length $P$. Its coordinate extends to all phases by
+\[
+ h(i,r)=B_i+r-j_i\pmod P.
+\]
+Each $F$ adds one, also across exits. The next letter is determined by residue parity up to a common offset, since this holds on the cycle and $F$ toggles the letter everywhere. Equal residues meet as soon as both phases are on the cycle. A transient phase $r<j_i$ can therefore merge with its distinct cycle representative in $j_i-r$ steps.
+
+Order paths so $u=j_A\ge v=j_B$ and put $\delta=u-v$. Denote the target by $L=\fl{3n/2}-3\ge n$. If $u\ge P$ then $P\le n$ since $2n=P+u+v$. Every cycle phase has a partner among the last $P$ transient phases of $A$, so costs at most $P$. A root with both phases transient can choose the higher one, of depth at most $m-1$.
+
+Henceforth $u<P$, implying $u<n$. Any transient root phase suffices. When $\delta=0$, reflection sends $h$ to $C_i-h$, where
+\[
+ C_i=2B_i+M_i-1-2j_i,\qquad C_B-C_A=P+\delta .
+\]
+Thus both operations permute residues independently of the path. A synchronizing word for the root and a distinct partner must start them at equal residues. Alternation alone then works within $u$ steps.
+
+\subsection*{A useful restriction on uncovered roots}
+We may take $0<\delta<P$ even and assume both phases of the designated position $x$ on its path of size $m$ are recurrent. Then $j_i\le m-1-x$. Choose the higher phase $m+x$ and let
+\[
+ z=m-x
+\]
+be its distance to the next path's entry. If $z\le j_{\mathrm{next}}$, the transient phase $j_{\mathrm{next}}-z$ of that path is a partner, merging in $z\le n$ steps. Consequently the only remaining case satisfies
+\[
+ j_i<m,\qquad j_{\mathrm{next}}<z\le m.
+\]
+These inequalities account for both initial orientations without enumerating positions.
+\newpage
+\section{Two explicit turns and arithmetic coverage}
+Set $H=\max(0,S_A-\delta)$ and $k=u-S_A+1+H$. The cycle residues $H,H+\delta$ lie respectively in $A,B$, since $\delta<P$. Their difference is even and nonzero. Rotate the chosen root to $H$ and choose its initial partner by rotating the other target backwards by the same amount on the cycle. This gives distinct original states with the same first letter. After $J$ their phases are
+\[
+ (A,S_A-1-H),\qquad (B,P-1-H-\delta).
+\]
+Now $1\le k\le u$ since $k=u+1-\min(S_A,\delta)$. Adding $k$ gives $u$ and $M_B$ respectively, so they meet at the entry of $A$.
+
+\textbf{Root on $A$.} Here $u<z\le a$, so $S_A>\delta$. The root lies $z$ steps before the end of the segment, hence reaches $H$ in $z-\delta$ steps. Total cost is $z-\delta+v+1$, bounded by both $a+2b-2$ and $2a-4$, using $v\le 2b-1$, $v\le a-3$ and $\delta\ge2$. Twice the first bound plus the second, divided by three, gives $(4n-8)/3\le 3n/2-3$.
+
+\textbf{Root on $B$.} The cost is $z+H+k$, with $u<z\le b$. When $S_A\le\delta$ this is at most $b+u-S_A+1$, bounded by $2b-1$ and $n+a-1$ since $u\le 2a-1$. Their weighted average with weights $1,2$ is $(4n-3)/3$. For $n\ge12$ this suffices, and its floors at $10,11$ are $12,13$, as required.
+
+When $S_A>\delta$, the cost becomes $z+2a-2\delta+1\le n+a-3$, sufficient if $a\le b$. Otherwise rotate $z$ steps to $(A,u)$, selecting the partner to reach $(A,u+\delta)$ by inverse rotation. Use the following sequence, where an omitted path in the first row is $A$:
+\[
+\begin{array}{rl}
+ J & (M_A-1-u,\ M_A-1-u-\delta)\\
+ F^{u+1} & ((B,v),(A,M_A-\delta))\\
+ J & ((B,M_B-1-v),(A,\delta-1))\\
+ F^{v+1} & ((A,u),(A,u)).
+\end{array}
+\]
+All phases are valid by $u+\delta<M_A$. The cost $z+u+v+2\le 3b-2$ suffices since $a\ge b+1$. This proves coverage directly, including the integer rounding in the archived obligation \texttt{upper\_3.smt2}.
+\newpage
+\section{An extremal family at every size}
+Write $n=2m+h$ with $h\in\{0,1\}$ and $m\ge5$. Put
+\[
+ e=\begin{cases}h&m\text{ even},\\0&m\text{ odd},\end{cases}
+ \quad d=h-e,\quad R=m+h-1,\quad T=2+e,\quad C=m+e .
+\]
+Take paths $A_0,\ldots,A_{m-1}$ and $B_0,\ldots,B_R$, with alternating edge labels starting at $0$ on $A$ and at $\beta$ on $B$. Use $\beta=0$ if $h=1$, and $\beta=(m-1)\bmod 2$ otherwise. Each edge swaps its endpoints. Complete missing transitions by loops except for the two terminal exits
+\[
+ A_{m-1}\longrightarrow B_T,\qquad B_R\longrightarrow A_0 .
+\]
+Designate $B_0$. Both exits land away from terminal states, hence are defects, and all other entries are reversible. The paths and exits give strong connectivity. Exit letters are $(m-1)\bmod2$ and $d$ respectively. They differ for odd $n$ and for even $n$ with even $m$. In these cases each letter has rank $n-1$, since changing its one terminal loop deletes exactly its terminal image.
+
+\begin{center}
+\includegraphics[width=.86\linewidth]{extremal_n12.pdf}
+
+\small Figure 1. The even construction at $n=12$, with designated state $B_0$. Edge labels are input letters. The two terminal exits are directed. Loops are omitted.
+\end{center}
+
+\subsection*{Why the machine synchronizes}
+By the coordinates in Section 3 the entries are
+\[
+ u=m-1+d,\qquad v=u-2.
+\]
+Indeed the next letter at $A_0$ is $1-d$, selecting the lower phase for $d=0$ and higher for $d=1$. At $B_T$ the lower phase $R-T=m-3+d$ has next letter $1-((m-1)\bmod2)$ by substitution. Thus $\delta=2$.
+
+For any pair choose the same next letter and advance until both phases lie on the cycle. Their oriented difference $s$ modulo $P$ is even. If nonzero, rotate to put them on opposite paths in either prescribed order. The proper nonempty interval of $A$ residues cannot be invariant under translation by $s$, because its unique entering boundary would move. The interval and its translate have equal size, so both set differences are nonempty.
+
+Reflecting in these two orders gives $s\mapsto -s\pm 2$ by Section 4. Returning to the cycle preserves the resulting difference. The two involutions generate translation by four and send zero to $\pm2$, so the orbit of zero contains every even residue. Reverse a path from zero to $s$, stopping upon first reaching zero. The pair then coincides on the cycle. Repeatedly merging two distinct members of the current image reduces rank to one.
+\newpage
+\section{A potential on original state pairs}
+Put $D=2m-2$ and recall $R=C+d-1$. Exclude cross pairs $A_x,B_y$ of sum $x+y=C+2$. Give diagonal pairs value zero. For all other allowed unordered pairs put
+\[
+ V=\begin{cases}
+ D+d-\max(x,y)& A_x,A_y,\quad |x-y|=2\ \text{or }x+y=1,\\
+ d+x&A_x,B_y,\quad x+y=C,\\
+ D+\max(g_1,g_2)&\text{otherwise},
+ \end{cases}
+\]
+where $g(A_x)=0$ and $g(B_y)=R-y$. Call the last case ordinary. Every distinct pair involving $B_0$ is allowed with value $D+R$. We check that each letter preserves the allowed domain and decreases $V$ by at most one.
+
+\textbf{No exits.} Such a step is reversible, so cannot merge distinct points. On $A$, points at distance two translate together except when zero loops and two moves to one. The pair $\{0,1\}$ swaps or becomes $\{0,2\}$. Thus the special class is preserved, and its maximum changes by at most one. On a cross pair of sum $C$ or $C+2$ the directions oppose since $C+\beta$ is odd. Neither coordinate is zero except possibly $x=0,y=R=C$, in which case the letter fixing zero exits $B$. Hence both sums are preserved under nonexit steps. Reversibility prevents entry from outside these classes. Ordinary gaps change by at most one.
+
+\textbf{Both exit.} The new pair $A_0,B_T$ is ordinary. The old gaps vanish and even the special cross value is at most $m\le D$.
+
+\textbf{One exit from two points on $A$.} The result $A_z,B_T$ has $z\le m-2$ because the edge incident to the terminal vertex has the other label. Thus the excluded sum is impossible. Sum $C$ requires $z=m-2$, reached only from $m-3$. The value drops from $D+d-(m-1)$ to $d+m-2$, exactly one. Otherwise the output has value at least $D$ and the input at most $D$.
+
+\textbf{One exit from two points on $B$.} The result $A_0,B_z$ has $z<R\le C$ for the same missing-image reason. It is ordinary. The exiting gap was zero and the remaining gap falls by at most one.
+
+\textbf{Only $A$ exits from a cross pair.} A distinct output on $B$ retains the nonexiting gap up to one, sufficient even for a special input. Collision would require a predecessor of $T$ on $B$. The edge $T,T+1$ has label $(\beta+T)\bmod 2=(m-1)\bmod2$, the exit letter of $A$. Its unique predecessor $T+1$ would give excluded input sum $C+2$.
+\newpage
+\section{Completion of the proof and related results}
+\textbf{Only $B$ exits from a cross pair.} The result is $A_0,A_z$. If $z=0$, its nonexiting predecessor was $1-d$, giving sum $C$ and value one. Otherwise the input value is at most $D$, since the departing gap vanishes. For $z=1$ the output is worth $D+d-1$. For $z=2$ it is worth $D+d-2$, sufficient if $d=1$. If $d=0$, reaching two requires predecessor three, so the input sum would be $3+R=C+2$, excluded. All other outputs have value $D$.
+
+Diagonals stay diagonal. This completes the invariant check. Telescoping over any merging word for $B_0$ gives
+\[
+ |w|\ge V_{\mathrm{initial}}-V_{\mathrm{final}}=D+R=3m-3+h=\fl{3n/2}-3 .
+\]
+Section 5 supplies a matching word. Together with the single-path argument this proves the theorem. \hfill$\square$
+
+\subsection*{Earlier examples and the scope of the theorem}
+The construction attributed to D\.zyga \cite{dzyga} appears in Szyku{\l}a's Figure~3 \cite[Section~2.3]{survey}. Wang and Dong \cite[Theorem~2]{wang} specify the boundary transitions and prove an exact threshold of $4p$ on $3p$ states, $p\ge3$. Zhang \cite[Theorem~C]{zhang} obtains $\fl{4n/3}$ at every size $n\ge9$. Both statements concern attained values. A matching universal upper bound would be a separate assertion.
+
+One must distinguish two uses of the word \emph{defect}. In \cite[Lemma~2.2]{zhang} the defect of a map is its corank. Our local count tests involutivity at individual inputs. For instance, Zhang's Section~2 gives successive images under $a$ of $u_1,J,v_1,u_{2k-1}$. Each of the first two inputs fails the return test. Also $u_{2k-1}a$ is an upper-arm state or the junction, never $v_1$. Thus this letter alone has at least three local defects. Small values of the unrestricted maximum exceeding our formula are consistent with Theorem~1.
+
+The comparison in the next section uses only that every machine constructed in Section~6 belongs to the unrestricted binary class. It requires no claim of optimality outside the local two-defect class.
+\newpage
+\normalsize
+\section{Consequences for the unrestricted binary maximum}
+Let $\mathrm{CWA}(n)$ maximize the same threshold over all strongly connected synchronizing binary automata of size $n$, as in \cite[p.~1]{zhang}. The two-defect class is a subclass. Consequently
+\[
+ \mathrm{CWA}(n)\ge M_2(n)=\fl{3n/2}-3\qquad(n\ge10).
+\]
+\textbf{Comparison with $\fl{4n/3}$.} The unrestricted maximum exceeds $\fl{4n/3}$ at $n=20$, since $27>\fl{80/3}=26$. For $n\ge22$, the real difference $3n/2-3-4n/3=n/6-3$ is at least $2/3$. Since $3n/2$ loses at most $1/2$ on flooring, strict inequality persists. This does not determine the unrestricted maximum, nor show that 20 is the smallest counterexample.
+
+\textbf{Additive constants.} No fixed additive constant suffices with slope $4/3$, even in the binary case. For $n=6t$ with $t\ge2$ the difference between our lower bound and $4n/3$ is $t-3$, which diverges. This leaves open a linear bound with a larger coefficient. The construction in \cite{zhang} and the exact threshold for the family in \cite{wang} are unaffected.
+
+\textbf{Corank-one consequence.} For every $n$ divisible by $4$ with $n\ge12$, Section~6 gives a binary automaton in which each letter has corank one and $\mu(B_0)=3n/2-3$. Thus even on this subclass no upper bound $cn+O(1)$ is possible for $c<3/2$.
+
+\subsection*{A reproducible twenty-state example}
+Identify $A_i=i$ and $B_i=10+i$ for $0\le i<10$. The two rows give the images under each input symbol, starting at state zero. The designated state is 10.
+\begin{verbatim}
+ x    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19
+ 0    1  0  3  2  5  4  7  6  9  8 10 12 11 14 13 16 15 18 17  0
+ 1    0  2  1  4  3  6  5  8  7 12 11 10 13 12 15 14 17 16 19 18
+\end{verbatim}
+Both letters have rank 19. The word $\mathtt{101010101010101010110101010}$ sends states 10 and 8 to 0. To check minimality independently, start with each distinct unordered pair that merges in one step. Assign it distance one, then run breadth-first search on reversed pair transitions. All 190 pairs receive finite distances. For partners $0$ through $19$ in order, omitting 10 with a dash, the distances from 10 are
+\[
+75,76,66,67,55,56,42,43,27,28,\text{--},28,27,43,42,56,55,67,66,76.
+\]
+Thus the least is 27. The finite check is separate from the proof for arbitrary $n$.
+
+\newpage
+\section{Verification and research materials}
+The accompanying source archive contains the proofs and the independent checks. The argument in Sections~2--8 uses no computer search. The Lean development uses the standard distribution of Lean 4.19.0. In the \texttt{original/lean} directory run \texttt{lake build}, followed by \texttt{sh check/replay.sh} for a second pass through the same kernel.
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\hline
+Statement & Lean declaration\\\hline
+Universal upper bound & \texttt{Duo.upper}\\
+Attainment, all sizes & \texttt{Physical.Family.attained}\\
+Exact maximum & \texttt{Alycon.M2\_iff}\\
+Counterexample at 20 & \texttt{Alycon.twenty}\\
+Strict comparison with $\fl{4n/3}$ & \texttt{Alycon.negative\_answer}\\
+Unbounded additive gap & \texttt{Alycon.unbounded\_gap}\\\hline
+\end{tabular}
+\end{center}
+The formal maximum combines a uniform upper bound and a root attaining it. The extra bound on adjacent identical letters and the corank observations are proved in the text. They are outside the formal maximum statement. The separate Python script \texttt{original/checks/twenty.py} reconstructs the pair distances in Section~9. The supplementary SMT queries check arithmetic formulations from an earlier phase-based derivation. No SMT answer is an assumption of the formal proof.
+
+\paragraph{Use of generative AI.}
+The automata project grew out of testing mathematical ideas about what information a computation preserves. This preprint and replication package concern finite automata. OpenAI ChatGPT and Codex contributed to mathematical discovery, proof development, implementation, verification, literature searches and manuscript drafting. Multiple AI-assisted checks shared the same research materials. They do not constitute external peer review.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{dzyga} M.~D\.zyga. \emph{Synchronizing automata with extremal properties}. Master's thesis, University of Wroc{\l}aw, 2018. Attribution via \cite{survey,wang}.
+\bibitem{early} M.~Szyku{\l}a. Improving the upper bound on the length of the shortest reset words. Extended version, \href{https://arxiv.org/abs/1702.05455v5}{arXiv:1702.05455v5}, 2018. Conference version, STACS 2018, LIPIcs 96, article 56. \href{https://doi.org/10.4230/LIPIcs.STACS.2018.56}{doi:10.4230/LIPIcs.STACS.2018.56}.
+\bibitem{survey} M.~Szyku{\l}a. Synchronizing automata: open problems. \emph{EPTCS} 451 (2026), 33--47. \href{https://doi.org/10.4204/EPTCS.451.3}{doi:10.4204/EPTCS.451.3}. Revised text, \href{https://arxiv.org/abs/2608.24245}{arXiv:2608.24245}.
+\bibitem{wang} Q.~Wang and D.~Dong. An exact compress-with-another threshold in a binary automaton family. \href{https://arxiv.org/abs/2610.07044v2}{arXiv:2610.07044v2}, 10 November 2026.
+\bibitem{zhang} E.~Zhang. Path automata: compression thresholds, a $\fl{4n/3}$ construction for every $n$, and exact reset thresholds. Zenodo, 11 September 2026. \href{https://doi.org/10.5281/zenodo.22700387}{doi:10.5281/zenodo.22700387}.
+\end{thebibliography}
+\endgroup
+\end{document}

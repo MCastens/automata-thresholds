@@ -1,0 +1,61 @@
+ℹ [19/91] Replayed Potentials
+info: ././././Potentials.lean:71:0: 'Physical.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/91] Replayed Words
+info: ././././Words.lean:131:0: 'Physical.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/91] Replayed Automata
+info: ././././Automata.lean:103:0: 'Alycon.exact_threshold' depends on axioms: [propext, Quot.sound]
+info: ././././Automata.lean:177:0: 'Alycon.component_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/91] Replayed Bound
+info: ././././Bound.lean:17:0: 'Physical.Family.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [24/91] Replayed PhysicalStructure
+info: ././././PhysicalStructure.lean:91:0: 'Physical.strongPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PhysicalStructure.lean:92:0: 'Physical.gate_spec' depends on axioms: [propext, Quot.sound]
+ℹ [25/91] Replayed Strong
+info: ././././Strong.lean:31:0: 'Physical.Family.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [26/91] Replayed Defects
+info: ././././Defects.lean:58:0: 'Physical.Family.twoDefects' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/91] Replayed Sync
+info: ././././Sync.lean:134:0: 'Alycon.Arcs.delta_two' depends on axioms: [propext, Quot.sound]
+ℹ [28/91] Replayed Instantiate
+info: ././././Instantiate.lean:109:0: 'Physical.Family.synchronizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/91] Replayed Attainment
+info: ././././Attainment.lean:28:0: 'Physical.Family.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/91] Replayed Blocks
+info: ././././Blocks.lean:63:0: 'Duo.Model.once' depends on axioms: [propext, Quot.sound]
+info: ././././Blocks.lean:64:0: 'Duo.Model.twice' depends on axioms: [propext, Quot.sound]
+ℹ [53/91] Replayed OnePath
+info: ././././OnePath.lean:90:0: 'Alycon.Path.adjacent_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OnePath.lean:91:0: 'Alycon.Path.end_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [54/91] Replayed Indexing
+info: ././././Indexing.lean:241:0: 'Alycon.Indexing.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Indexing.lean:242:0: 'Alycon.Indexing.other_endpoint' depends on axioms: [propext, Quot.sound]
+info: ././././Indexing.lean:243:0: 'Alycon.Indexing.Segment.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Indexing.lean:244:0: 'Alycon.Indexing.Segment.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [56/91] Replayed Easy
+info: ././././Easy.lean:66:0: 'Duo.Model.nextEntry' depends on axioms: [propext, Quot.sound]
+info: ././././Easy.lean:67:0: 'Duo.Model.deep' depends on axioms: [propext, Quot.sound]
+ℹ [57/91] Replayed Cycle
+info: ././././Cycle.lean:98:0: 'Duo.Model.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Cycle.lean:99:0: 'Duo.Model.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [58/91] Replayed Coverage
+info: ././././Coverage.lean:75:0: 'Sharp.targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Coverage.lean:76:0: 'Sharp.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/91] Replayed Upper
+info: ././././Upper.lean:62:0: 'Duo.Model.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [61/91] Replayed Projected
+info: ././././Projected.lean:82:0: 'Duo.Model.Paths.allRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [62/91] Replayed Closed
+info: ././././Closed.lean:152:0: 'Alycon.Closed.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [64/91] Replayed Single
+info: ././././Single.lean:57:0: 'Alycon.Path.fromChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [65/91] Replayed Classify
+info: ././././Classify.lean:112:0: 'Duo.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [68/91] Replayed Sharp
+info: ././././Sharp.lean:24:0: 'Alycon.sharp_two_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Sharp.lean:25:0: 'Alycon.M2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [90/91] Built Comparison
+info: ././././Comparison.lean:24:0: 'Alycon.exceeds_four_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Comparison.lean:25:0: 'Alycon.twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Comparison.lean:26:0: 'Alycon.negative_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Comparison.lean:41:0: 'Alycon.unbounded_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

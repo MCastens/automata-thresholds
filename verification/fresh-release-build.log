@@ -1,0 +1,252 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/91] Built PhysicalBase
+ℹ [4/91] Built Automata
+info: ././././Automata.lean:103:0: 'Alycon.exact_threshold' depends on axioms: [propext, Quot.sound]
+info: ././././Automata.lean:177:0: 'Alycon.component_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/91] Built Coverage
+info: ././././Coverage.lean:75:0: 'Sharp.targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Coverage.lean:76:0: 'Sharp.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8/91] Built Case14
+✔ [10/91] Built Case11
+✔ [12/91] Built Case15
+✔ [14/91] Built Case13
+✔ [16/91] Built Case10
+✔ [18/91] Built Case09
+✔ [20/91] Built Case07
+✔ [22/91] Built Case12
+✔ [24/91] Built Case05
+✔ [26/91] Built Case01
+✔ [28/91] Built Case06
+✔ [30/91] Built Case03
+✔ [31/91] Built Case08
+✔ [34/91] Built Phase
+ℹ [36/91] Built Sync
+info: ././././Sync.lean:134:0: 'Alycon.Arcs.delta_two' depends on axioms: [propext, Quot.sound]
+ℹ [38/91] Built OnePath
+info: ././././OnePath.lean:90:0: 'Alycon.Path.adjacent_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OnePath.lean:91:0: 'Alycon.Path.end_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/91] Built Blocks
+info: ././././Blocks.lean:63:0: 'Duo.Model.once' depends on axioms: [propext, Quot.sound]
+info: ././././Blocks.lean:64:0: 'Duo.Model.twice' depends on axioms: [propext, Quot.sound]
+ℹ [42/91] Built Cycle
+info: ././././Cycle.lean:98:0: 'Duo.Model.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Cycle.lean:99:0: 'Duo.Model.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [44/91] Built Case02
+✔ [46/91] Built Case04
+ℹ [48/91] Built Easy
+info: ././././Easy.lean:66:0: 'Duo.Model.nextEntry' depends on axioms: [propext, Quot.sound]
+info: ././././Easy.lean:67:0: 'Duo.Model.deep' depends on axioms: [propext, Quot.sound]
+ℹ [50/91] Built Indexing
+info: ././././Indexing.lean:241:0: 'Alycon.Indexing.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Indexing.lean:242:0: 'Alycon.Indexing.other_endpoint' depends on axioms: [propext, Quot.sound]
+info: ././././Indexing.lean:243:0: 'Alycon.Indexing.Segment.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Indexing.lean:244:0: 'Alycon.Indexing.Segment.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [52/91] Built Paths
+✔ [54/91] Built Case00
+ℹ [56/91] Built Potentials
+info: ././././Potentials.lean:71:0: 'Physical.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [58/91] Built Bridge
+ℹ [60/91] Built PhysicalStructure
+info: ././././PhysicalStructure.lean:91:0: 'Physical.strongPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PhysicalStructure.lean:92:0: 'Physical.gate_spec' depends on axioms: [propext, Quot.sound]
+ℹ [62/91] Built Strong
+info: ././././Strong.lean:31:0: 'Physical.Family.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [63/91] Built Defects
+info: ././././Defects.lean:58:0: 'Physical.Family.twoDefects' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [66/91] Built Bound
+info: ././././Bound.lean:17:0: 'Physical.Family.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [68/91] Built Upper
+info: ././././Upper.lean:62:0: 'Duo.Model.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [70/91] Built Closed
+info: ././././Closed.lean:152:0: 'Alycon.Closed.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [72/91] Built JoinPath
+ℹ [74/91] Built Single
+info: ././././Single.lean:57:0: 'Alycon.Path.fromChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [76/91] Built Words
+info: ././././Words.lean:131:0: 'Physical.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [78/91] Built Projection
+ℹ [80/91] Built Projected
+info: ././././Projected.lean:82:0: 'Duo.Model.Paths.allRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [82/91] Built Classify
+info: ././././Classify.lean:112:0: 'Duo.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [84/91] Built Instantiate
+info: ././././Instantiate.lean:109:0: 'Physical.Family.synchronizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [86/91] Built Attainment
+info: ././././Attainment.lean:28:0: 'Physical.Family.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [88/91] Built Sharp
+info: ././././Sharp.lean:24:0: 'Alycon.sharp_two_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Sharp.lean:25:0: 'Alycon.M2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [90/91] Built Comparison
+info: ././././Comparison.lean:24:0: 'Alycon.exceeds_four_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Comparison.lean:25:0: 'Alycon.twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Comparison.lean:26:0: 'Alycon.negative_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Comparison.lean:41:0: 'Alycon.unbounded_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+OK Automata replayed 80 skipped_unsafe_or_partial 25
+OK Attainment replayed 8 skipped_unsafe_or_partial 0
+OK Blocks replayed 36 skipped_unsafe_or_partial 3
+OK Bound replayed 4 skipped_unsafe_or_partial 0
+OK Bridge replayed 57 skipped_unsafe_or_partial 13
+OK Case01 replayed 18 skipped_unsafe_or_partial 0
+OK Case02 replayed 18 skipped_unsafe_or_partial 0
+OK Case00 replayed 18 skipped_unsafe_or_partial 0
+OK Case03 replayed 18 skipped_unsafe_or_partial 0
+OK Case05 replayed 18 skipped_unsafe_or_partial 0
+OK Case04 replayed 18 skipped_unsafe_or_partial 0
+OK Case06 replayed 18 skipped_unsafe_or_partial 0
+OK Case07 replayed 18 skipped_unsafe_or_partial 0
+OK Case09 replayed 18 skipped_unsafe_or_partial 0
+OK Case08 replayed 18 skipped_unsafe_or_partial 0
+OK Case10 replayed 18 skipped_unsafe_or_partial 0
+OK Case11 replayed 18 skipped_unsafe_or_partial 0
+OK Case12 replayed 18 skipped_unsafe_or_partial 0
+OK Case13 replayed 18 skipped_unsafe_or_partial 0
+OK Case14 replayed 18 skipped_unsafe_or_partial 0
+OK Classify replayed 28 skipped_unsafe_or_partial 5
+OK Case15 replayed 18 skipped_unsafe_or_partial 0
+OK Comparison replayed 10 skipped_unsafe_or_partial 0
+OK Coverage replayed 20 skipped_unsafe_or_partial 0
+OK Cycle replayed 50 skipped_unsafe_or_partial 3
+OK Defects replayed 13 skipped_unsafe_or_partial 2
+OK Easy replayed 40 skipped_unsafe_or_partial 0
+OK Indexing replayed 79 skipped_unsafe_or_partial 7
+OK Closed replayed 145 skipped_unsafe_or_partial 13
+OK JoinPath replayed 43 skipped_unsafe_or_partial 13
+OK Paths replayed 22 skipped_unsafe_or_partial 9
+OK OnePath replayed 56 skipped_unsafe_or_partial 3
+OK Phase replayed 50 skipped_unsafe_or_partial 25
+OK PhysicalBase replayed 8 skipped_unsafe_or_partial 13
+OK PhysicalStructure replayed 46 skipped_unsafe_or_partial 11
+OK Potentials replayed 22 skipped_unsafe_or_partial 9
+OK Projected replayed 23 skipped_unsafe_or_partial 0
+OK Sharp replayed 4 skipped_unsafe_or_partial 0
+OK Single replayed 22 skipped_unsafe_or_partial 0
+OK Strong replayed 5 skipped_unsafe_or_partial 0
+OK Projection replayed 73 skipped_unsafe_or_partial 3
+OK Sync replayed 58 skipped_unsafe_or_partial 3
+OK Upper replayed 36 skipped_unsafe_or_partial 4
+OK Instantiate replayed 75 skipped_unsafe_or_partial 17
+OK Words replayed 201 skipped_unsafe_or_partial 23
+Checking Cover.lean
+'Cover.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Return.lean
+'Return.merge' depends on axioms: [propext, Quot.sound]
+'Return.anchor' depends on axioms: [propext, Quot.sound]
+Checking FiniteOrbit.lean
+'FiniteOrbit.boundedReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOrbit.preimage' depends on axioms: [propext, Quot.sound]
+'FiniteOrbit.enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOrbit.boundedReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOrbit.recurrentInj' depends on axioms: [propext, Quot.sound]
+Checking Gap.lean
+'Gap.recurrent' depends on axioms: [propext, Quot.sound]
+'Gap.attain' depends on axioms: [propext, Quot.sound]
+Checking GapDFA.lean
+'Gap.properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.exactTransientCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RecurrenceBounds.lean
+'RecurrenceBounds.shortPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceBounds.anchoredExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceBounds.anchoredDepthOne' depends on axioms: [propext, Quot.sound]
+'RecurrenceBounds.compressByDepth' depends on axioms: [propext, Quot.sound]
+Checking Fold/Fold.lean
+'Fold.sc1' does not depend on any axioms
+'Fold.sc2' does not depend on any axioms
+'Fold.f10' does not depend on any axioms
+'Fold.f11' does not depend on any axioms
+'Fold.f20' does not depend on any axioms
+'Fold.f21' does not depend on any axioms
+'Fold.mu1' does not depend on any axioms
+'Fold.mu2' does not depend on any axioms
+Checking Fold/Specification.lean
+'Fold.exactDist_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.second_merger' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fold/PhaseSemantics.lean
+'Fold.boundedCycleOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.orbitSpec' depends on axioms: [propext, Quot.sound]
+'Fold.recurs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.firstEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fold/ArchivedExamples.lean
+'Fold.twelvePhaseZero' does not depend on any axioms
+'Fold.twelvePhaseOne' does not depend on any axioms
+'Fold.eightPhaseZero' does not depend on any axioms
+'Fold.eightPhaseOne' does not depend on any axioms
+'Fold.twelveFoldZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.twelveFoldOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.eightFoldZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.eightFoldOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multi/Multi.lean
+'Multi.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multi/Projection.lean
+'Multi.phaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multi/PeriodicPhase.lean
+'Multi.boundedEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Multi.phasePairCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Multi.periodicTransport' depends on axioms: [propext, Quot.sound]
+'Multi.actualPhaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Anchor.lean
+'Physical.Odd.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Odd.lean
+'Physical.Odd.localRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Physical.Odd.mustVisit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Assembly.lean
+'Physical.Odd.rayStep' depends on axioms: [propext, Quot.sound]
+'Physical.Odd.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Gateway.lean
+'Physical.Odd.gatewayPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Physical.Odd.exactAnchoredThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/CycleWitness.lean
+'Physical.Odd.wordLength' depends on axioms: [propext, Quot.sound]
+'Physical.Odd.depthOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Canonical.lean
+'Physical.Odd.finiteThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Physical.Odd.finiteRecurrenceCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Period.lean
+'Torus.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Exact.lean
+'Torus.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.exactThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Connectivity.lean
+'Torus.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Family.lean
+'Torus.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.parametersExist' depends on axioms: [propext, Quot.sound]
+Checking Torus/Fibers.lean
+'Torus.verticalFiber' depends on axioms: [propext, Quot.sound]
+'Torus.tripleDistinct' depends on axioms: [propext, Quot.sound]
+'Torus.allRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.prefixObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/DFA.lean
+'Torus.officialFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Path
+Lower
+Exact
+'Gap.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Upper
+'Gap.K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Gap.Exact : Int → Int → Int → Int → Prop :=
+fun k t l d =>
+  (∃ y, Gap.state t l y ∧ l ≠ y ∧ Gap.M k t l d l y) ∧
+    ∀ (y : Int), Gap.state t l y → l ≠ y → ∀ (w : List Bool), Gap.run k t l l w = Gap.run k t l y w → d ≤ ↑w.length
+Gap.K4 (k t j : Int) (hk : k ≥ 2) (ht : t ≥ 2 * k) (hj : 2 * t ≤ 2 * k + j) :
+  Gap.Exact k t (2 * k + j) (2 * k + j + 4 * k - 1 + if j < 4 * (t - k) then 0 else if t = 2 * k then 1 else 2)
+'Gap.K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Capacity.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.liftClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.oneClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.threeM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSeven.counterexample' depends on axioms: [propext]
+'Single.shortPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootTransport.safe_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootTransport.chain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootTransport.merge_from_safe' depends on axioms: [propext, Quot.sound]
+'RootTransport.common_three_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootTransport.guarded_step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

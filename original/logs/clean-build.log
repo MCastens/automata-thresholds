@@ -1,0 +1,80 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+✔ [1/25] Built PhysicalBase
+ℹ [2/26] Built Automata
+info: ././././Automata.lean:103:0: 'Alycon.exact_threshold' depends on axioms: [propext, Quot.sound]
+info: ././././Automata.lean:177:0: 'Alycon.component_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3/26] Built Case15
+✔ [4/26] Built Case14
+✔ [5/26] Built Case13
+✔ [6/26] Built Case11
+✔ [7/26] Built Case12
+✔ [8/26] Built Case10
+✔ [9/26] Built Case09
+✔ [10/26] Built Case07
+✔ [11/26] Built Case08
+✔ [12/26] Built Case06
+✔ [13/26] Built Case05
+✔ [14/26] Built Case03
+✔ [15/26] Built Case04
+✔ [16/26] Built Case02
+✔ [17/31] Built Case01
+ℹ [19/52] Built Sync
+info: ././././Sync.lean:134:0: 'Alycon.Arcs.delta_two' depends on axioms: [propext, Quot.sound]
+✔ [35/52] Built Phase
+ℹ [36/55] Built Blocks
+info: ././././Blocks.lean:63:0: 'Duo.Model.once' depends on axioms: [propext, Quot.sound]
+info: ././././Blocks.lean:64:0: 'Duo.Model.twice' depends on axioms: [propext, Quot.sound]
+ℹ [38/57] Built OnePath
+info: ././././OnePath.lean:90:0: 'Alycon.Path.adjacent_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OnePath.lean:91:0: 'Alycon.Path.end_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/57] Built Indexing
+info: ././././Indexing.lean:241:0: 'Alycon.Indexing.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Indexing.lean:242:0: 'Alycon.Indexing.other_endpoint' depends on axioms: [propext, Quot.sound]
+info: ././././Indexing.lean:243:0: 'Alycon.Indexing.Segment.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Indexing.lean:244:0: 'Alycon.Indexing.Segment.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [40/61] Built Case00
+ℹ [42/61] Built Easy
+info: ././././Easy.lean:66:0: 'Duo.Model.nextEntry' depends on axioms: [propext, Quot.sound]
+info: ././././Easy.lean:67:0: 'Duo.Model.deep' depends on axioms: [propext, Quot.sound]
+✔ [43/61] Built Paths
+ℹ [44/61] Built Cycle
+info: ././././Cycle.lean:98:0: 'Duo.Model.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Cycle.lean:99:0: 'Duo.Model.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [45/82] Built Potentials
+info: ././././Potentials.lean:71:0: 'Physical.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [54/82] Built Bridge
+ℹ [56/82] Built Coverage
+info: ././././Coverage.lean:75:0: 'Sharp.targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Coverage.lean:76:0: 'Sharp.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/89] Built PhysicalStructure
+info: ././././PhysicalStructure.lean:91:0: 'Physical.strongPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PhysicalStructure.lean:92:0: 'Physical.gate_spec' depends on axioms: [propext, Quot.sound]
+ℹ [62/89] Built Words
+info: ././././Words.lean:131:0: 'Physical.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [64/89] Built Closed
+info: ././././Closed.lean:152:0: 'Alycon.Closed.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [66/89] Built Bound
+info: ././././Bound.lean:17:0: 'Physical.Family.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [68/89] Built Upper
+info: ././././Upper.lean:62:0: 'Duo.Model.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [70/89] Built Strong
+info: ././././Strong.lean:31:0: 'Physical.Family.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [72/89] Built Defects
+info: ././././Defects.lean:58:0: 'Physical.Family.twoDefects' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [74/89] Built JoinPath
+✔ [76/89] Built Projection
+ℹ [78/89] Built Single
+info: ././././Single.lean:57:0: 'Alycon.Path.fromChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [80/89] Built Projected
+info: ././././Projected.lean:82:0: 'Duo.Model.Paths.allRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [82/89] Built Classify
+info: ././././Classify.lean:112:0: 'Duo.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [84/89] Built Instantiate
+info: ././././Instantiate.lean:109:0: 'Physical.Family.synchronizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [86/89] Built Attainment
+info: ././././Attainment.lean:28:0: 'Physical.Family.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [88/89] Built Sharp
+info: ././././Sharp.lean:24:0: 'Alycon.sharp_two_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Sharp.lean:25:0: 'Alycon.M2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

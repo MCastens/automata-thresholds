@@ -1,0 +1,35 @@
+{
+  "exhaustive_n4_binary": {
+    "machines": 4848,
+    "max_cycles": 3,
+    "fold_phase_checks": 9696,
+    "roots": 19392,
+    "multi_uncovered": 1872,
+    "max_excess_h+r+1": 0
+  },
+  "random_period_2": {
+    "machines": 3254,
+    "max_cycles": 9,
+    "fold_phase_checks": 6508,
+    "roots": 49926,
+    "multi_uncovered": 25237,
+    "max_excess_h+r+1": 0,
+    "h+1": 7
+  },
+  "random_period_3": {
+    "machines": 5568,
+    "max_cycles": 9,
+    "fold_phase_checks": 16704,
+    "roots": 84524,
+    "multi_uncovered": 35333,
+    "max_excess_h+r+1": 0
+  },
+  "random_period_4": {
+    "machines": 6160,
+    "max_cycles": 7,
+    "fold_phase_checks": 24640,
+    "roots": 95557,
+    "multi_uncovered": 36462,
+    "max_excess_h+r+1": 0
+  }
+}

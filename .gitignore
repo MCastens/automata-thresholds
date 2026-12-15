@@ -1,0 +1,9 @@
+.lake/
+*.olean
+*.ilean
+*.pdf.tmp
+*.aux
+*.log.tmp
+*.xdv
+*.synctex.gz
+__pycache__/

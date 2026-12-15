@@ -1,0 +1,25 @@
+Exact.lean: OK
+Lower.lean: OK
+Path.lean: OK
+Upper.lean: OK
+gap.py: OK
+generate_lower.py: OK
+replay.log: OK
+replay.sh: OK
+lean-toolchain: OK
+README.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Path
+Lower
+Exact
+'Gap.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Upper
+'Gap.K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Gap.Exact : Int → Int → Int → Int → Prop :=
+fun k t l d =>
+  (∃ y, Gap.state t l y ∧ l ≠ y ∧ Gap.M k t l d l y) ∧
+    ∀ (y : Int), Gap.state t l y → l ≠ y → ∀ (w : List Bool), Gap.run k t l l w = Gap.run k t l y w → d ≤ ↑w.length
+Gap.K4 (k t j : Int) (hk : k ≥ 2) (ht : t ≥ 2 * k) (hj : 2 * t ≤ 2 * k + j) :
+  Gap.Exact k t (2 * k + j) (2 * k + j + 4 * k - 1 + if j < 4 * (t - k) then 0 else if t = 2 * k then 1 else 2)
+'Gap.K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.closed' depends on axioms: [propext, Classical.choice, Quot.sound]

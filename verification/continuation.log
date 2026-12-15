@@ -1,0 +1,93 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking Cover.lean
+'Cover.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Return.lean
+'Return.merge' depends on axioms: [propext, Quot.sound]
+'Return.anchor' depends on axioms: [propext, Quot.sound]
+Checking FiniteOrbit.lean
+'FiniteOrbit.boundedReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOrbit.preimage' depends on axioms: [propext, Quot.sound]
+'FiniteOrbit.enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOrbit.boundedReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOrbit.recurrentInj' depends on axioms: [propext, Quot.sound]
+Checking Gap.lean
+'Gap.recurrent' depends on axioms: [propext, Quot.sound]
+'Gap.attain' depends on axioms: [propext, Quot.sound]
+Checking GapDFA.lean
+'Gap.properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.exactTransientCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RecurrenceBounds.lean
+'RecurrenceBounds.shortPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceBounds.anchoredExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceBounds.anchoredDepthOne' depends on axioms: [propext, Quot.sound]
+'RecurrenceBounds.compressByDepth' depends on axioms: [propext, Quot.sound]
+Checking Fold/Fold.lean
+'Fold.sc1' does not depend on any axioms
+'Fold.sc2' does not depend on any axioms
+'Fold.f10' does not depend on any axioms
+'Fold.f11' does not depend on any axioms
+'Fold.f20' does not depend on any axioms
+'Fold.f21' does not depend on any axioms
+'Fold.mu1' does not depend on any axioms
+'Fold.mu2' does not depend on any axioms
+Checking Fold/Specification.lean
+'Fold.exactDist_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.second_merger' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fold/PhaseSemantics.lean
+'Fold.boundedCycleOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.orbitSpec' depends on axioms: [propext, Quot.sound]
+'Fold.recurs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.firstEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fold/ArchivedExamples.lean
+'Fold.twelvePhaseZero' does not depend on any axioms
+'Fold.twelvePhaseOne' does not depend on any axioms
+'Fold.eightPhaseZero' does not depend on any axioms
+'Fold.eightPhaseOne' does not depend on any axioms
+'Fold.twelveFoldZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.twelveFoldOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.eightFoldZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.eightFoldOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multi/Multi.lean
+'Multi.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multi/Projection.lean
+'Multi.phaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multi/PeriodicPhase.lean
+'Multi.boundedEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Multi.phasePairCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Multi.periodicTransport' depends on axioms: [propext, Quot.sound]
+'Multi.actualPhaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Anchor.lean
+'Physical.Odd.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Odd.lean
+'Physical.Odd.localRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Physical.Odd.mustVisit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Assembly.lean
+'Physical.Odd.rayStep' depends on axioms: [propext, Quot.sound]
+'Physical.Odd.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Gateway.lean
+'Physical.Odd.gatewayPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Physical.Odd.exactAnchoredThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/CycleWitness.lean
+'Physical.Odd.wordLength' depends on axioms: [propext, Quot.sound]
+'Physical.Odd.depthOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Odd/Canonical.lean
+'Physical.Odd.finiteThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Physical.Odd.finiteRecurrenceCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Period.lean
+'Torus.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Exact.lean
+'Torus.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.exactThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Connectivity.lean
+'Torus.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/Family.lean
+'Torus.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.parametersExist' depends on axioms: [propext, Quot.sound]
+Checking Torus/Fibers.lean
+'Torus.verticalFiber' depends on axioms: [propext, Quot.sound]
+'Torus.tripleDistinct' depends on axioms: [propext, Quot.sound]
+'Torus.allRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Torus.prefixObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Torus/DFA.lean
+'Torus.officialFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

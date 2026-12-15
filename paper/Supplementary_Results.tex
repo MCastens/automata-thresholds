@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.01in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Supplementary results on designated-state compression},pdfauthor={Michael Castens}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\B}{\mathsf{B}}
+\newcommand{\A}{\mathsf{A}}
+\title{Supplementary results on designated-state compression}
+\author{Michael Castens}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This note states the exact anchored and recurrence costs in the odd extremal family, the path-family threshold associated with Question K.4, and the scope of a periodic obstruction. It accompanies the formal developments and distinguishes ordinary compression, anchoring, and the periodic restriction. The general linear upper-bound conjecture remains open.
+\end{abstract}
+
+\section{The odd extremal family}
+Let $m\ge5$ and $e=1$ for even $m$, $e=0$ for odd $m$. Use paths $\A_0,\ldots,\A_{m-1}$ and $\B_0,\ldots,\B_m$, with edge labels $0,1$ alternating from label $0$ at coordinate zero. Missing inputs fix the state except at the two terminal vertices. Their missing inputs send $\A_{m-1}$ to $\B_{2+e}$ and $\B_m$ to $\A_0$. The root is $q=\B_0$.
+
+An anchored word sends the root and a distinct partner $p$ to $p$. For a word $u$, consider the self-map $x\mapsto xu$. A point is recurrent when some positive iterate returns to it. If the root is transient and its $d$th iterate is recurrent, use the cost $|u|d$. Here $d$ is any positive integer.
+
+\begin{theorem}
+On the specified family the ordinary threshold at $q$ is $3m-2$. The least anchored length is $4m-4+e$. The least positive-depth cost is $3m-2$, attained by a word whose first application sends $q$ to a recurrent point.
+\end{theorem}
+
+\paragraph{The anchored lower bound.}
+Use the allowed pair domain and potential from the main paper. On this odd family every first collision is at $\A_0$, and a pair starting at $\B_0$ must visit $\{\B_m,\A_{1-e}\}$ before its first collision. The potential at this pair is $2m-2$, so that many further letters are needed. These local deductions are checked in \texttt{continuation/Odd/Odd.lean}. After the collision, returning from $\A_0$ to the anchor costs at least $j$ for $p=\A_j$, or at least $m$ for a partner on $\B$. The latter follows because the first exit from $\A$ requires reaching its terminal vertex and taking its exit.
+
+Write $s$ for the length of a prefix reaching the gateway pair. Always $s\ge m$, since the root either climbs to $\B_m$ or leaves $\B$. The lower bound for a partner on $\B$ follows at once. For a partner $\A_j$, it suffices to prove $s+j\ge 2m-2+e$. Define a height by
+\[
+ H(\A_j)=j,\qquad H(\B_j)=m+j-2-e
+\]
+and give a step that exits $\B$ an additional $2m-1-e$ units of height. The change of height with this added amount is at most one per letter, by the transition rules.
+
+If the root ends at $\B_m$ and has exited $\B$, the height inequality gives $s\ge m+2m-1-e$. Otherwise the root stayed on $\B$. If the partner never exited $\A$, the two coordinates follow the same pair of matchings on the nonnegative integers. Their invariant is $|x-y|$ for equal parities and $x+y+1$ for opposite parities. It is preserved by a common instruction, including a loop at zero. At the start it is at most $j+1$, and at the gateway at least $m-1+e$. Thus $s+j\ge 2m-2+e$. If the partner exited and returned to $\A_{1-e}$, the height inequality instead gives $s+j\ge 2m-2e$. This suffices for odd $m$. For even $m$, the gateway contains $\A_0$, and the last letter was $1$ because only that letter has $\B_m$ in its image. A step ending at $\A_0$ on letter $1$ spends no height increment, including the added exit amount. The inequality therefore improves by one.
+
+If the root ends at $\A_{1-e}$, the partner ends at $\B_m$. The height inequality gives $s+j\ge 2m-2-e$, sufficient for odd $m$. For even $m$, suppose $s+j\le 2m-2$. Then the partner gains at least $s-1$ units of ordinary height. No step strictly decreases its height, since all other steps could increase it by at most one. While the partner is on $\A$, the root stays on $\B$, with coordinate at most the partner's and matching its parity whenever the root coordinate is positive. The $\A$ exit occurs on letter $1$ and puts the partner at $\B_3$. On that step the root either has coordinate at most $3$ or has parity opposite to $3$. While the partner is on $\B$, its coordinate is at least $3$ and it can only advance under the no-descent condition. The root either lies at or below the partner's coordinate or has opposite parity. In the first case it cannot exit on a step advancing the partner, and in the second case it moves toward zero, or loops at zero. These rules preserve the stated condition. This prevents the root from ending on $\A$. Thus $s+j\ge 2m-1$ also in this case.
+
+Adding the gateway, suffix and return bounds gives $4m-4+e$. For equality, take the minimum merging witness from the main paper for the partner $\A_{m-2+e}$ and append the alternating forward path from $\A_0$ to that partner. The result is checked on the original finite-state model by \texttt{Physical.Odd.finiteThreshold}.
+
+\paragraph{The recurrence cost.}
+If the $d$th iterate of a transient root lies on a cycle of length $r>0$ under a word $u$, its $r$th iterate is a distinct partner with the same image under $u^d$. Thus the ordinary threshold bounds $|u|d$ from below. For equality write $\operatorname{alt}_c(\ell)$ for $\ell$ alternating letters starting at $c$. Use
+\[
+ u=\operatorname{alt}_0(2m-1+e)\operatorname{alt}_e(m-1-e).
+\]
+The root maps to $\A_0$. For odd $m$, $u$ interchanges $\A_0$ and $\B_2$. For even $m$, its cycle is
+\[
+ \A_0,\ \B_1,\ \A_1,\ \B_3,\ \A_3,\ \ldots,\ 
+ \A_{m-3},\ \B_{m-1},\ \B_2,\ \A_0 .
+\]
+The checks in \texttt{CycleWitness.lean} split each alternating block at path exits. On a path a forward initial letter advances until the exit. The other initial letter moves toward zero, loops once, then advances. The two-block formulas are checked for each listed transition, uniformly in the path sizes. The root lies outside each displayed cycle. The equality and canonical interpretation are in \texttt{Physical.Odd.finiteRecurrenceCost}.
+
+\section{The path threshold associated with Question K.4}
+The separate signed-coordinate development in \texttt{k4/} treats the transition system specified in \texttt{Path.lean}. Its negative coordinates encode the lower arm, zero the junction, and positive coordinates the upper arm of Zhang's \href{https://doi.org/10.5281/zenodo.22700387}{version-four path automaton}. For integers $k\ge2$, $\ell=2k+j$ and $2k\le t\le k+\lfloor j/2\rfloor$, put $h=t-k$. Under the explicit transitions, the designated threshold at the upper endpoint is
+\[
+ \ell+4k-1+\begin{cases}
+ 0 & j<4h,\\
+ 1 & j\ge4h\text{ and }t=2k,\\
+ 2 & j\ge4h\text{ and }t>2k.
+ \end{cases}
+\]
+Lean proves \texttt{Gap.K4} with hypotheses $k\ge2$, $t\ge2k$ and $2t\le2k+j$. The lower proof checks a partition of inverse edges and inducts over an arbitrary common word. The upper proof constructs the attaining words. The original source SHA-256 values are recorded in the proof package. Access to the version-four supplementary PDF was unavailable during this release check, so the claim here is tied to the formal transition table and parameter inequalities.
+
+\section{Conditional compression of a large subset}
+Let $S$ contain at least two states of a strongly connected synchronizing automaton on $n$ states, and put $m=n-|S|$. Compression of $S$ means that one common word decreases its cardinality. If $m\ge3$ and some set with more than $m$ vertices has each pair mergeable within $h\ge3$ letters, then there is a compression of $S$ within $h+m$ letters. Each pair may have its own word. At $h=2m-1$ the bound is $3m-1$. This is \texttt{Large.oneClique} and \texttt{Large.threeM}.
+
+A related certificate uses integer-valued rows on states. Given a list of $r$ rows with the triangular independence certificate and the pullback capacity hypotheses in \texttt{Capacity.certified}, the theorem \texttt{Capacity.transfer} bounds the length by $H+n-r$. This representation permits constraints derived from different short-pair graphs. The conditions are essential to the stated result. Compare the short-pair methods of Wang and Dong, \href{https://arxiv.org/abs/2610.39833v2}{arXiv:2610.39833v2}.
+
+\section{Two limits on stronger strategies}
+The torus family lives on $(\mathbb Z/P\mathbb Z)^2$. One letter translates horizontally. The vertical letter translates vertically with two diverted inputs, so that three inputs have one common output. For any fixed prefix budget $B\ge0$ and period budget $K\ge1$, a sufficiently large integer modulus gives strong connectivity and synchronization, the ordinary designated threshold $P-K+2$, and impossibility of merging the designated state with an initialization of length at most $B$ followed by repetitions of a nonempty word of length at most $K$. The exclusion also applies within a final partial repetition. The determinant proof and the finite-state interpretation are in \texttt{Torus.officialFamily} and \texttt{Torus.prefixObstruction}. Primality is unnecessary.
+
+A separate seven-state ternary example has shortest designated mergers of length nine. One has rank five and another has rank four. Thus $|w|+\operatorname{rank}(w)\le 2n-1$ fails when quantified over every shortest merger for arbitrary alphabets. The certificate \texttt{RankSeven.counterexample} gives explicit tables and a pair potential. The quantifier over some shortest merger and the binary-alphabet restriction are distinct matters.
+\paragraph{Use of generative AI.}
+OpenAI ChatGPT and Codex assisted with mathematical discovery, proof development, Lean formalization, computational checks, and drafting. The replication package identifies the checked declarations and records their proof dependencies. Independent specialist review is pending.
+
+\end{document}

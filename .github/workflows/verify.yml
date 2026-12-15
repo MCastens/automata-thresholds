@@ -1,0 +1,25 @@
+name: Verify Lean proofs
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan and the pinned toolchain
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check the release manifest
+        run: sha256sum -c --quiet SHA256SUMS
+      - name: Check the twenty-state witness
+        run: python3 original/checks/twenty.py
+      - name: Build and audit
+        run: |
+          lean --version
+          sh verify.sh

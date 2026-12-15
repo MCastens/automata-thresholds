@@ -1,0 +1,5 @@
+'RootTransport.safe_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootTransport.chain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootTransport.merge_from_safe' depends on axioms: [propext, Quot.sound]
+'RootTransport.common_three_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootTransport.guarded_step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

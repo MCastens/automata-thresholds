@@ -1,0 +1,412 @@
+{
+  "rows": [
+    {
+      "m": 5,
+      "n": 11,
+      "mu": 13,
+      "alpha": 16,
+      "anchor": 3,
+      "shortest_transient_period": [
+        7,
+        3,
+        "abababa",
+        56
+      ]
+    },
+    {
+      "m": 6,
+      "n": 13,
+      "mu": 16,
+      "alpha": 21,
+      "anchor": 5,
+      "shortest_transient_period": [
+        7,
+        3,
+        "abababa",
+        56
+      ]
+    },
+    {
+      "m": 7,
+      "n": 15,
+      "mu": 19,
+      "alpha": 24,
+      "anchor": 5,
+      "shortest_transient_period": [
+        9,
+        3,
+        "ababababa",
+        104
+      ]
+    },
+    {
+      "m": 8,
+      "n": 17,
+      "mu": 22,
+      "alpha": 29,
+      "anchor": 7,
+      "shortest_transient_period": [
+        9,
+        3,
+        "ababababa",
+        104
+      ]
+    },
+    {
+      "m": 9,
+      "n": 19,
+      "mu": 25,
+      "alpha": 32,
+      "anchor": 7,
+      "shortest_transient_period": [
+        11,
+        3,
+        "abababababa",
+        173
+      ]
+    },
+    {
+      "m": 10,
+      "n": 21,
+      "mu": 28,
+      "alpha": 37,
+      "anchor": 9,
+      "shortest_transient_period": [
+        11,
+        3,
+        "abababababa",
+        173
+      ]
+    },
+    {
+      "m": 11,
+      "n": 23,
+      "mu": 31,
+      "alpha": 40,
+      "anchor": 9,
+      "shortest_transient_period": [
+        13,
+        3,
+        "ababababababa",
+        268
+      ]
+    },
+    {
+      "m": 12,
+      "n": 25,
+      "mu": 34,
+      "alpha": 45,
+      "anchor": 11,
+      "shortest_transient_period": [
+        13,
+        3,
+        "ababababababa",
+        268
+      ]
+    },
+    {
+      "m": 13,
+      "n": 27,
+      "mu": 37,
+      "alpha": 48,
+      "anchor": 11,
+      "shortest_transient_period": [
+        15,
+        3,
+        "abababababababa",
+        392
+      ]
+    },
+    {
+      "m": 14,
+      "n": 29,
+      "mu": 40,
+      "alpha": 53,
+      "anchor": 13,
+      "shortest_transient_period": [
+        15,
+        3,
+        "abababababababa",
+        392
+      ]
+    },
+    {
+      "m": 15,
+      "n": 31,
+      "mu": 43,
+      "alpha": 56,
+      "anchor": 13,
+      "shortest_transient_period": [
+        17,
+        3,
+        "ababababababababa",
+        550
+      ]
+    },
+    {
+      "m": 16,
+      "n": 33,
+      "mu": 46,
+      "alpha": 61,
+      "anchor": 15,
+      "shortest_transient_period": [
+        17,
+        3,
+        "ababababababababa",
+        550
+      ]
+    },
+    {
+      "m": 17,
+      "n": 35,
+      "mu": 49,
+      "alpha": 64,
+      "anchor": 15,
+      "shortest_transient_period": [
+        19,
+        3,
+        "abababababababababa",
+        745
+      ]
+    },
+    {
+      "m": 18,
+      "n": 37,
+      "mu": 52,
+      "alpha": 69,
+      "anchor": 17,
+      "shortest_transient_period": [
+        19,
+        3,
+        "abababababababababa",
+        745
+      ]
+    },
+    {
+      "m": 19,
+      "n": 39,
+      "mu": 55,
+      "alpha": 72,
+      "anchor": 17
+    },
+    {
+      "m": 20,
+      "n": 41,
+      "mu": 58,
+      "alpha": 77,
+      "anchor": 19
+    },
+    {
+      "m": 21,
+      "n": 43,
+      "mu": 61,
+      "alpha": 80,
+      "anchor": 19
+    },
+    {
+      "m": 22,
+      "n": 45,
+      "mu": 64,
+      "alpha": 85,
+      "anchor": 21
+    },
+    {
+      "m": 23,
+      "n": 47,
+      "mu": 67,
+      "alpha": 88,
+      "anchor": 21
+    },
+    {
+      "m": 24,
+      "n": 49,
+      "mu": 70,
+      "alpha": 93,
+      "anchor": 23
+    },
+    {
+      "m": 25,
+      "n": 51,
+      "mu": 73,
+      "alpha": 96,
+      "anchor": 23
+    },
+    {
+      "m": 26,
+      "n": 53,
+      "mu": 76,
+      "alpha": 101,
+      "anchor": 25
+    },
+    {
+      "m": 27,
+      "n": 55,
+      "mu": 79,
+      "alpha": 104,
+      "anchor": 25
+    },
+    {
+      "m": 28,
+      "n": 57,
+      "mu": 82,
+      "alpha": 109,
+      "anchor": 27
+    },
+    {
+      "m": 29,
+      "n": 59,
+      "mu": 85,
+      "alpha": 112,
+      "anchor": 27
+    },
+    {
+      "m": 30,
+      "n": 61,
+      "mu": 88,
+      "alpha": 117,
+      "anchor": 29
+    },
+    {
+      "m": 31,
+      "n": 63,
+      "mu": 91,
+      "alpha": 120,
+      "anchor": 29
+    },
+    {
+      "m": 32,
+      "n": 65,
+      "mu": 94,
+      "alpha": 125,
+      "anchor": 31
+    },
+    {
+      "m": 33,
+      "n": 67,
+      "mu": 97,
+      "alpha": 128,
+      "anchor": 31
+    },
+    {
+      "m": 34,
+      "n": 69,
+      "mu": 100,
+      "alpha": 133,
+      "anchor": 33
+    },
+    {
+      "m": 35,
+      "n": 71,
+      "mu": 103,
+      "alpha": 136,
+      "anchor": 33
+    },
+    {
+      "m": 36,
+      "n": 73,
+      "mu": 106,
+      "alpha": 141,
+      "anchor": 35
+    },
+    {
+      "m": 37,
+      "n": 75,
+      "mu": 109,
+      "alpha": 144,
+      "anchor": 35
+    },
+    {
+      "m": 38,
+      "n": 77,
+      "mu": 112,
+      "alpha": 149,
+      "anchor": 37
+    },
+    {
+      "m": 39,
+      "n": 79,
+      "mu": 115,
+      "alpha": 152,
+      "anchor": 37
+    },
+    {
+      "m": 40,
+      "n": 81,
+      "mu": 118,
+      "alpha": 157,
+      "anchor": 39
+    },
+    {
+      "m": 41,
+      "n": 83,
+      "mu": 121,
+      "alpha": 160,
+      "anchor": 39
+    },
+    {
+      "m": 42,
+      "n": 85,
+      "mu": 124,
+      "alpha": 165,
+      "anchor": 41
+    },
+    {
+      "m": 43,
+      "n": 87,
+      "mu": 127,
+      "alpha": 168,
+      "anchor": 41
+    },
+    {
+      "m": 44,
+      "n": 89,
+      "mu": 130,
+      "alpha": 173,
+      "anchor": 43
+    },
+    {
+      "m": 45,
+      "n": 91,
+      "mu": 133,
+      "alpha": 176,
+      "anchor": 43
+    },
+    {
+      "m": 46,
+      "n": 93,
+      "mu": 136,
+      "alpha": 181,
+      "anchor": 45
+    },
+    {
+      "m": 47,
+      "n": 95,
+      "mu": 139,
+      "alpha": 184,
+      "anchor": 45
+    },
+    {
+      "m": 48,
+      "n": 97,
+      "mu": 142,
+      "alpha": 189,
+      "anchor": 47
+    },
+    {
+      "m": 49,
+      "n": 99,
+      "mu": 145,
+      "alpha": 192,
+      "anchor": 47
+    },
+    {
+      "m": 50,
+      "n": 101,
+      "mu": 148,
+      "alpha": 197,
+      "anchor": 49
+    }
+  ],
+  "gateway_transitions": 171810,
+  "roots": 2576
+}

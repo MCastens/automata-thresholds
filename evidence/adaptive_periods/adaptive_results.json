@@ -1,0 +1,42 @@
+{
+  "exhaustive_n4": {
+    "stats": {
+      "machines": 18648,
+      "roots": 74592,
+      "analytic_2": 74544,
+      "candidate_2": 74592,
+      "analytic_3": 74592,
+      "candidate_3": 74592,
+      "analytic_5": 74592,
+      "candidate_5": 74592,
+      "hard": 192,
+      "hard_analytic_2": 192,
+      "hard_candidate_2": 192,
+      "hard_analytic_3": 192,
+      "hard_candidate_3": 192,
+      "hard_analytic_5": 192,
+      "hard_candidate_5": 192
+    },
+    "first_failure": null
+  },
+  "random": {
+    "stats": {
+      "machines": 2426,
+      "roots": 29372,
+      "analytic_2": 25648,
+      "candidate_2": 29372,
+      "analytic_3": 28747,
+      "candidate_3": 29372,
+      "analytic_5": 29357,
+      "candidate_5": 29372,
+      "hard": 2,
+      "hard_analytic_2": 1,
+      "hard_candidate_2": 2,
+      "hard_analytic_3": 2,
+      "hard_candidate_3": 2,
+      "hard_analytic_5": 2,
+      "hard_candidate_5": 2
+    },
+    "first_failure": null
+  }
+}

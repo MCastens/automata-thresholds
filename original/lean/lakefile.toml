@@ -1,0 +1,138 @@
+name = "Alycon"
+version = "0.1.0"
+defaultTargets = ["Attainment", "Automata", "Blocks", "Bound", "Bridge", "Case00", "Case01", "Case02", "Case03", "Case04", "Case05", "Case06", "Case07", "Case08", "Case09", "Case10", "Case11", "Case12", "Case13", "Case14", "Case15", "Classify", "Closed", "Comparison", "Coverage", "Cycle", "Defects", "Easy", "Indexing", "Instantiate", "JoinPath", "OnePath", "Paths", "Phase", "PhysicalBase", "PhysicalStructure", "Potentials", "Projected", "Projection", "Sharp", "Single", "Strong", "Sync", "Upper", "Words"]
+
+[[lean_lib]]
+name = "Attainment"
+
+[[lean_lib]]
+name = "Automata"
+
+[[lean_lib]]
+name = "Blocks"
+
+[[lean_lib]]
+name = "Bound"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Case00"
+
+[[lean_lib]]
+name = "Case01"
+
+[[lean_lib]]
+name = "Case02"
+
+[[lean_lib]]
+name = "Case03"
+
+[[lean_lib]]
+name = "Case04"
+
+[[lean_lib]]
+name = "Case05"
+
+[[lean_lib]]
+name = "Case06"
+
+[[lean_lib]]
+name = "Case07"
+
+[[lean_lib]]
+name = "Case08"
+
+[[lean_lib]]
+name = "Case09"
+
+[[lean_lib]]
+name = "Case10"
+
+[[lean_lib]]
+name = "Case11"
+
+[[lean_lib]]
+name = "Case12"
+
+[[lean_lib]]
+name = "Case13"
+
+[[lean_lib]]
+name = "Case14"
+
+[[lean_lib]]
+name = "Case15"
+
+[[lean_lib]]
+name = "Classify"
+
+[[lean_lib]]
+name = "Closed"
+
+[[lean_lib]]
+name = "Comparison"
+
+[[lean_lib]]
+name = "Coverage"
+
+[[lean_lib]]
+name = "Cycle"
+
+[[lean_lib]]
+name = "Defects"
+
+[[lean_lib]]
+name = "Easy"
+
+[[lean_lib]]
+name = "Indexing"
+
+[[lean_lib]]
+name = "Instantiate"
+
+[[lean_lib]]
+name = "JoinPath"
+
+[[lean_lib]]
+name = "OnePath"
+
+[[lean_lib]]
+name = "Paths"
+
+[[lean_lib]]
+name = "Phase"
+
+[[lean_lib]]
+name = "PhysicalBase"
+
+[[lean_lib]]
+name = "PhysicalStructure"
+
+[[lean_lib]]
+name = "Potentials"
+
+[[lean_lib]]
+name = "Projected"
+
+[[lean_lib]]
+name = "Projection"
+
+[[lean_lib]]
+name = "Sharp"
+
+[[lean_lib]]
+name = "Single"
+
+[[lean_lib]]
+name = "Strong"
+
+[[lean_lib]]
+name = "Sync"
+
+[[lean_lib]]
+name = "Upper"
+
+[[lean_lib]]
+name = "Words"

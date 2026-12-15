@@ -1,0 +1,29 @@
+outer hashes 6
+Proof_and_Replication.zip 122 CRC, SHA and copy OK
+ALYCON_multicycle_continuation.zip 7 CRC, SHA and copy OK
+ALYCON_adaptive_periods.zip 13 CRC, SHA and copy OK
+ALYCON_recurrence_frontier.zip 8 CRC, SHA and copy OK
+ALYCON_periodic_obstruction.zip 8 CRC, SHA and copy OK
+total internal 158
+replay 0 
+replay_hard 0 
+sharp_control 0 
+adaptive 0 
+adaptive_results.json JSON equal True
+sharp_control_results.json JSON equal True
+run 0 
+gap 0 
+extra 0 
+extra_results.json JSON equal True
+gap_results.json JSON equal True
+results.json JSON equal True
+prefix 0 
+explicit 0 
+verify 0 
+prefix_results.json JSON equal True
+explicit_results.json JSON equal True
+results.json JSON equal True
+multicycle_verify 0 
+fold_probe 0 
+multicycle_results.json JSON equal True
+fold_probe_results.json JSON equal True

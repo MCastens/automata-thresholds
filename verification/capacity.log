@@ -1,0 +1,16 @@
+Capacity.lean: OK
+Cliques.lean: OK
+Large.lean: OK
+lean-toolchain: OK
+replay.sh: OK
+README.md: OK
+build.log: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Capacity.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.liftClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.oneClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.threeM' depends on axioms: [propext, Classical.choice, Quot.sound]
