@@ -1,0 +1,12 @@
+name: Runner startup diagnostic
+on:
+  push:
+    branches: [ci-runner-diagnostic]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo 'GitHub-hosted runner started successfully'
